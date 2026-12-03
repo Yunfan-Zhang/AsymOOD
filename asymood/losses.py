@@ -5,7 +5,7 @@ import torch.nn.functional as F
 
 
 # This formulation follows SupContrast, distributed under the BSD 2-Clause
-# License. Attribution details are provided in THIRD_PARTY_LICENSES.md.
+# License. Attribution and license text are retained in README.md.
 def tail_ood_contrastive_loss(
     id_features: torch.Tensor,
     ood_features: torch.Tensor,
