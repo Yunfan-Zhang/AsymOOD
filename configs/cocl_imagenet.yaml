@@ -1,0 +1,29 @@
+base_method: cocl
+dataset: imagenet
+model: resnet50
+num_classes: 1000
+auxiliary_samples: 300000
+data:
+  train_batch_size: 256
+  ood_batch_size: 256
+  eval_batch_size: 100
+training:
+  epochs: 100
+  optimizer: sgd
+  learning_rate: 0.1
+  momentum: 0.9
+  nesterov: true
+  weight_decay: 0.0001
+  scheduler: cosine
+loss:
+  ocl_weight: 0.02
+  prototype_weight: 0.01
+  debias_weight: 0.01
+  prototype_temperature: 0.07
+  debias_margin: 1.0
+asymood:
+  ehno_radius: 10.0
+  ehno_temperature: 1.0
+  edft_radius: 0.01
+  edft_steps: 10
+  edft_step_size: 0.01

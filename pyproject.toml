@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asymood"
+version = "1.0.0"
+description = "Asymmetric perturbation for long-tailed OOD detection"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [
+  {name = "Yunfan Zhang"},
+  {name = "Yiu-ming Cheung"},
+  {name = "Yufei Peng"},
+  {name = "Mingjie Zhao"},
+]
+dependencies = [
+  "numpy>=1.24",
+  "Pillow>=9.5",
+  "PyYAML>=6.0",
+  "scikit-learn>=1.3",
+  "torch>=2.1",
+  "torchvision>=0.16",
+]
+
+[project.urls]
+Repository = "https://github.com/Yunfan-Zhang/AsymOOD"
+Issues = "https://github.com/Yunfan-Zhang/AsymOOD/issues"
+
+[tool.setuptools.packages.find]
+include = ["asymood*"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]

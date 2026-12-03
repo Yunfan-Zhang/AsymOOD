@@ -1,0 +1,32 @@
+base_method: pascl
+dataset: cifar100
+model: resnet18
+num_classes: 100
+auxiliary_samples: 30000
+data:
+  imbalance_ratio: 0.01
+  train_batch_size: 256
+  ood_batch_size: 256
+  eval_batch_size: 512
+training:
+  epochs: 200
+  optimizer: adam
+  learning_rate: 0.001
+  weight_decay: 0.0005
+  scheduler: cosine
+stage2:
+  epochs: 10
+  batch_size: 128
+  learning_rate: 0.0005
+  weight_decay: 0.0005
+  logit_tau: 1.0
+loss:
+  ood_weight: 0.5
+  contrastive_weight: 0.02
+  temperature: 0.2
+asymood:
+  ehno_radius: 0.01
+  ehno_temperature: 1.0
+  edft_radius: 0.1
+  edft_steps: 10
+  edft_step_size: 0.01

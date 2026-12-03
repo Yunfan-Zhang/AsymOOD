@@ -1,0 +1,28 @@
+base_method: cocl
+dataset: cifar100
+model: resnet18
+num_classes: 100
+auxiliary_samples: 300000
+data:
+  imbalance_ratio: 0.01
+  train_batch_size: 128
+  ood_batch_size: 256
+  eval_batch_size: 512
+training:
+  epochs: 100
+  optimizer: adam
+  learning_rate: 0.001
+  weight_decay: 0.0005
+  scheduler: cosine
+loss:
+  ocl_weight: 0.05
+  prototype_weight: 0.05
+  debias_weight: 0.1
+  prototype_temperature: 0.07
+  debias_margin: 1.0
+asymood:
+  ehno_radius: 10.0
+  ehno_temperature: 1.0
+  edft_radius: 0.01
+  edft_steps: 10
+  edft_step_size: 0.01

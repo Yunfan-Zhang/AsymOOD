@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you find this code helpful for your research, please cite our AAAI 2027 paper."
+type: software
+title: AsymOOD
+repository-code: "https://github.com/Yunfan-Zhang/AsymOOD"
+authors:
+  - family-names: Zhang
+    given-names: Yunfan
+  - family-names: Cheung
+    given-names: Yiu-ming
+  - family-names: Peng
+    given-names: Yufei
+  - family-names: Zhao
+    given-names: Mingjie
+preferred-citation:
+  type: conference-paper
+  title: "Asymmetric Perturbation for Long-Tailed Out-of-Distribution Detection"
+  authors:
+    - family-names: Zhang
+      given-names: Yunfan
+    - family-names: Cheung
+      given-names: Yiu-ming
+    - family-names: Peng
+      given-names: Yufei
+    - family-names: Zhao
+      given-names: Mingjie
+  collection-title: Proceedings of the AAAI Conference on Artificial Intelligence
+  year: 2027
