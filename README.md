@@ -2,10 +2,6 @@
 
 Official implementation of **Asymmetric Perturbation for Long-Tailed Out-of-Distribution Detection**, accepted at **AAAI 2027**.
 
-**Yunfan Zhang, Yiu-ming Cheung, Yufei Peng, Mingjie Zhao**
-
-Department of Computer Science, Hong Kong Baptist University
-
 ## Overview
 
 Long-tailed training creates two related difficulties: unseen OOD inputs can be accepted as frequent head classes, while valid inputs from scarce tail classes can be rejected as OOD. **AsymOOD** addresses these difficulties through two asymmetric, training-time feature perturbations.
